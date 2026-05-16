@@ -14,6 +14,36 @@ This is Skill 02 in the InnerG Intel creative sales toolkit. It pairs with Creat
 - Soft pitch scripts for designers
 - CSV output with outreach fields
 
+## Use In Codex
+
+Paste this into Codex:
+
+```text
+Use Creative Outreach Writer.
+
+Turn these leads into outreach messages for a graphic designer.
+Write:
+- Instagram DM
+- SMS
+- short email
+- first follow-up
+
+Keep it specific, useful, and not spammy. Reference the design need and suggest one clear next step.
+
+Lead list:
+[paste leads here]
+```
+
+More examples:
+
+```text
+Use Creative Outreach Writer on this lead list. Write Instagram DMs and short emails for each Hot lead.
+```
+
+```text
+Use Creative Outreach Writer to write a soft follow-up for businesses that did not reply after two days.
+```
+
 ## Install
 
 ```bash
@@ -52,4 +82,3 @@ business_name, category, location, website, socials, phone, email, lead_score, d
 3. Website + Brand Audit Snapshot
 4. Offer Builder
 5. Follow-Up Tracker
-
